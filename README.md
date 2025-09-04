@@ -1,16 +1,12 @@
-## Hi there 👋
+# Hi there, I'm Siranush 👋
 
-<!--
-**SirKhotsanyann/SirKhotsanyann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🚀 Full-Stack JavaScript Developer | 4+ Years Experience
+- 💻 Building scalable web apps with Node.js, Express, Nest, React, Next.js, MongoDB, MySQL 
+- ⚡ Passionate about clean code, performance & problem-solving
+- 🌱 Always learning new tech & contributing to open-source
+- 💃 Love dancing and expressing creativity off-screen
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Featured Projects
+- [Insurance Platform API](https://github.com/SirKhotsanyann/Insurance-Platform-Api) — REST API built with Node.js and MongoDB  
+- [Insurance Platform Admin Panel](https://github.com/SirKhotsanyann/Insurance-Platform-Admin-Panel) — Web dashboard built with React and integrates with the API  
+- [Insurance Platform Mobile App](https://github.com/SirKhotsanyann/Insurance-Platform-Mobile-App) — Cross-platform app using React Native
